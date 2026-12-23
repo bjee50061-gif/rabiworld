@@ -1,0 +1,1 @@
+{"version": 1, "include": ["/", "/index.html", "/api/*", "/clip/*", "/oauth/*", "/.well-known/*", "/robots.txt", "/sitemap.xml"], "exclude": []}
